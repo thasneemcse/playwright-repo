@@ -1,0 +1,17 @@
+/*
+BDD-behaviour driven development
+its a testing approch
+cucumber is used here.
+has some components.one is feature file- it has the testing steps i it.
+gherkin syntax
+'.feature' is the extension usedstep definition is another component.its a file where the method of the step are dwfined 
+
+
+keyword used in gherkin syntax
+1.feature-used to describe the functionality that we are going to text
+2.Scenario-represents the test cases
+3.Given- used to set the preconditions
+4.When-used to define the actions
+5. Then- used for setting the expectation
+6.And- keyword is used for adding multple given,when,then
+*/

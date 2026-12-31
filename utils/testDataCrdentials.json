@@ -1,0 +1,10 @@
+{
+    "validUserName":"standard_user",
+    "validPassWord":"secret_sauce",
+    "invalidUserName":"standard_use",
+    "invalidPassWord":"secret sauce",
+    "validUserName":"standard_user",
+    "invalidPassWord":"secret sauce",
+    "invalidUserName":"standard_use",
+    "validPassWord":"secret_sauce"
+}
